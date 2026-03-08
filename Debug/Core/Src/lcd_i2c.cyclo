@@ -1,0 +1,12 @@
+../Core/Src/lcd_i2c.c:17:13:LCD_I2C_Write	1
+../Core/Src/lcd_i2c.c:25:13:LCD_PulseEnable	1
+../Core/Src/lcd_i2c.c:36:13:LCD_SendNibble	1
+../Core/Src/lcd_i2c.c:46:13:LCD_SendByte	1
+../Core/Src/lcd_i2c.c:52:13:LCD_SendCommand	3
+../Core/Src/lcd_i2c.c:62:13:LCD_SendData	1
+../Core/Src/lcd_i2c.c:67:6:LCD_Init	1
+../Core/Src/lcd_i2c.c:121:6:LCD_Clear	1
+../Core/Src/lcd_i2c.c:127:6:LCD_SetCursor	2
+../Core/Src/lcd_i2c.c:134:6:LCD_WriteChar	1
+../Core/Src/lcd_i2c.c:139:6:LCD_WriteString	2
+../Core/Src/lcd_i2c.c:147:6:LCD_DisplayReadings	2

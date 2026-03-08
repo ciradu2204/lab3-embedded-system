@@ -1,0 +1,4 @@
+../Core/Src/led_indicator.c:13:6:LED_Init	1
+../Core/Src/led_indicator.c:20:6:LED_AllOff	1
+../Core/Src/led_indicator.c:27:6:LED_SetZone	5
+../Core/Src/led_indicator.c:49:12:LED_UpdateByTemperature	5
